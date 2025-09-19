@@ -1,0 +1,5 @@
+filcop.ali
+filcop.o
+out/
+*.o
+*.ali

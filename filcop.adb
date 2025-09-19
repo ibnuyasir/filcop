@@ -184,9 +184,9 @@ begin
             Put_Line("Done!"); Put_Line("Lines processed: " & Integer 'Image(COUNT_LINE));
             Put_Line("Characters processed: " & Integer 'Image(COUNT_CHARACTERS));
             Put_Line("Output written to: " & To_String(O_FILES)); Put_Line("Processing time: " & Duration 'Image(Processing_Duration) & " seconds");            
-            create_log_msg("Processing completed successfully", "INFO"); create_log_msg("Statistics: Lines=" & Integer 'Image(COUNT_LINE) & 
-                            ", Characters=" & Integer 'Image(COUNT_CHARACTERS) &
-                            ", Duration=" & Duration 'Image(Processing_Duration), "INFO");
+            
+            create_log_msg("Processing completed successfully", "INFO");
+            create_log_msg("Statistics: Lines=" & Integer 'Image(COUNT_LINE) & ", Characters=" & Integer 'Image(COUNT_CHARACTERS) & ", Duration=" & Duration 'Image(Processing_Duration), "INFO");
                             
    exception
       when Ada.Text_IO.Name_Error => report_error("Could not open files for processing");
